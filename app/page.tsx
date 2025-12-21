@@ -656,7 +656,7 @@ export default function Home() {
                   <div className="grid-stack-item-content bg-red-100 rounded-lg shadow-lg border border-zinc-300 flex flex-col h-full overflow-auto">
                     <div className="flex items-center justify-between mb-1 px-2 pt-2">
                       <h2 className="text-lg font-bold text-black">
-                        Toplam Gelir Karşılaştırma
+                      Toplam Gelir Eşiğine Göre Şube Performans Karşılaştırması
                       </h2>
                       <button
                         onClick={() => setComparisonCardVisible(false)}
